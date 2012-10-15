@@ -1,1 +1,3 @@
-Welcome to the calatrava wiki!
+Welcome to the Calatrava wiki!
+
+* [Getting Started](Getting-Started)
