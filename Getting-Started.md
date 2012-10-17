@@ -34,7 +34,7 @@ need to be installed beforehand.
    installing using homebrew.
 
 If you have never set up your Mac for Ruby development before, here
-are a [[Setting-Up|simple set of steps]] to get you up and running
+are a [[simple set of steps|Setting-Up]] to get you up and running
 with all the required pieces.
 
 # Getting Started
