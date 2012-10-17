@@ -1,3 +1,5 @@
+**To learn more about Calatrava, start by reading the [[overview]].**
+
 # Dependencies
 
 It should be as easy to get started with Calatrava as

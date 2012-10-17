@@ -13,7 +13,7 @@ pieces.
 
 4. Launch Terminal.
 
-5. Install `[rvm](http://rvm.io)`: `curl -L https://get.rvm.io | bash -s stable --ruby`
+5. Install [rvm](http://rvm.io): `curl -L https://get.rvm.io | bash -s stable --ruby`
 
 6. Install Ruby 1.9.3: `rvm install 1.9.3@p0`
 
