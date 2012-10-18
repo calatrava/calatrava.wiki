@@ -79,6 +79,9 @@ following methods.
 The two files containing these implementations must be placed in the
 feature directory under `shell/pages`.
 
+Using the shell as the UI in your iOS or Android app requires some
+specific things be done. This is described on the [[Shell]] page.
+
 ## iOS Page Implementations
 
 For iOS page implementations, create a new class that inherits from
