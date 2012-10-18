@@ -45,6 +45,56 @@ only functions you need to implement.
 
 ## Mobile Web & Shell Page Implementations
 
+For Mobile Web apps, and the shell shared across all apps, pages are
+implemented in two parts: there is a fragment of Haml providing the
+markup and a CoffeeScript function that returns an object containing
+five known functions. There are some naming rules that must be
+followed.
+
+* The CoffeeScript function *must* be stored in the hash
+  `calatrava.pageView`. The hash key *must* be the page name.
+
+* The Haml fragment *must* be a `div`. The class of the `div` *must*
+  be `page` and the id of the `div` *must* be the page name.
+
+The CoffeeScript function should return an object that contains the
+following methods.
+
+* `get(<fieldName>)`: Return the value of the named field. Typically,
+  you would use Zepto to query the DOM for the appropriate value.
+
+* `render(<viewMessage>)`: Update the UI of the page according to what
+  is in the `viewMessage`. Typically, you would use an
+  [ICanHaz.js](http://icanhazjs.com/) template.
+
+* `bind(<event>, <handler>)`: This directly corresponds to the `bind`
+  method from a page reference. The implementation for this function
+  typically maps from a semantic event, like 'search', to a physical
+  event, like 'clicked the button with id search'.
+
+* `show()`: Show the page, typically by unhiding the `div`.
+
+* `hide()`: Hide the page, typically by hiding the `div`.
+
+The two files containing these implementations must be placed in the
+feature directory under `shell/pages`.
+
 ## iOS Page Implementations
+
+For iOS page implementations, create a new class that inherits from
+`BaseUIViewController`. This new class *must* be named
+`<PageName>ViewController`. The class should implement the following
+methods.
+
+* `valueForField:(NSString *)field`: Used by the `get` method of the
+  page reference to read a field value. Returns the value.
+
+* `render:(NSDictionary *)viewMessage`: Used by the `render` method of
+  the page reference.
+
+When implementing your iOS view controller you will typically be
+binding to events raised by iOS native widgets. to get these events
+back to the kernel, use the method `dispatchEvent:(NSString
+*)eventName withArgs:(NSArray *)args` provided by the base class.
 
 ## Android Page Implementations
