@@ -98,3 +98,20 @@ back to the kernel, use the method `dispatchEvent:(NSString
 *)eventName withArgs:(NSArray *)args` provided by the base class.
 
 ## Android Page Implementations
+
+For Android page implementations, create a new class that inherits
+from `com.calatrava.bridge.RegisteredActivity`. This new class *must*
+be tagged with the `CalatravaPage` annotation, including the `name`
+attribute set to the page name. The class should implement the
+following methods.
+
+* `String getFieldValue(String field)`: Used by the `get` method of
+  the page reference to read a field value. Returns the value.
+
+* `void render(final String json)`: Used by the `render` method of the
+  page reference.
+
+Again, your Android activity must raise semantic events back to the
+kernel. To do this, use the method
+`com.calatrava.bridge.RegisteredActivity.triggerEvent(String event,
+String... extraArgs)`.
