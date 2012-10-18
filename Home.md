@@ -4,4 +4,5 @@ Welcome to the Calatrava wiki!
 * [[Setting Up]]
 * [[Overview]]
 * [[Pages]]
+* [[Shell]]
 * [[Bridge API]]
