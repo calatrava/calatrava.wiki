@@ -14,13 +14,13 @@ quite small.
 
 * `calatrava.bridge.request(<options>)`: Issue an AJAX
   request. `options` is an object that can contain the following keys.
-  ** `url`: The URL to issue the request to.
-  ** `method`: The HTTP method to use.
-  ** `body`: The body to include with the request. Optional.
-  ** `success`: A callback to invoke on success.
-  ** `failure`: A callback to invoke if the request fails. Optional.
-  ** `contentType`: The Content-Type header to use. Optional.
-  ** `customHeaders`: A hash of additional custom headers to attach to
+  * `url`: The URL to issue the request to.
+  * `method`: The HTTP method to use.
+  * `body`: The body to include with the request. Optional.
+  * `success`: A callback to invoke on success.
+  * `failure`: A callback to invoke if the request fails. Optional.
+  * `contentType`: The Content-Type header to use. Optional.
+  * `customHeaders`: A hash of additional custom headers to attach to
   the request. Optional.
 
 * `calatrava.bridge.pages.pageNamed(<pageName>)`: Returns the page
