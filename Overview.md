@@ -75,12 +75,14 @@ match the kernel. Each feature contains pairs of Haml and CoffeeScript
 to implement the page objects.
 
 We recommend that you start by building all UIs in HTML, and only
-switching to native when necessary. There are two advantages.
+switching to native when necessary. There are three advantages.
 
 1. Automated acceptance testing of the app is very easy using a web UI
 running in a browser.
 
 2. You build a Mobile Web app for free.
+
+3. Iterating over interaction design tends to be faster using web technologies. You can replace with native once the design is validated.
 
 ## Bridge
 
