@@ -15,7 +15,7 @@ pieces.
 
 5. Install [rvm](http://rvm.io): `curl -L https://get.rvm.io | bash -s stable --ruby`
 
-6. Install Ruby 1.9.3: `rvm install 1.9.3@p0`
+6. Install Ruby 1.9.3: `rvm install 1.9.3`
 
 7. Switch to using the RVM installed Ruby: `rvm use 1.9.3`
 
