@@ -29,4 +29,10 @@ quite small.
 * `calatrava.bridge.timers.start(<timeout>, <callback>)`: Start a
   timer to fire after the timeout, given in milliseconds. When the
   timeout expires, the callback is called. Returns a timer handle.
+  
+* `calatrava.bridge.plugins.call(<pluginName>, <method>, <args>)`:
+  Calls a previously registered plugin named `<pluginName>`. Execute
+  the `<method>`, with `<args>`. Exactly what the method means, and if
+  one is even used is up to the plugin to define. This will forward on
+  to the native implementation of your plugin.
 
