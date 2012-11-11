@@ -25,8 +25,11 @@ kernel. This will typically call the `calatrava.bridge.plugins.call()`
 function to reach the native implementation. See [[Bridge-API]] for
 the parameters to this function.
 
-Often, this code will take references to any callbacks. The function
-`calatravaId()` is useful for identifying these.
+If your plugin takes callbacks to later be invoked from native code,
+then you will need to use
+`calatrava.bridge.plugins.rememberCallback()` to obtain a callback
+handle. Pass this handle through to your native code in the args
+object that you pass to `calatrava.bridge.plugins.call()`.
 
 ## Mobile Web
 
@@ -51,6 +54,12 @@ To register a plugin with Calatrava, call
 
 2. `pluginImpl`: Function: The plugin function as described above.
 
+If a callback handle has been passed to your web plugin
+implementation, then you can invoke this callback from the web by
+calling `calatrava.bridge.runtime.invokePluginCallback()`, the first
+argument must be the callback handle. Pass any additional arguments as
+the second parameter. For multiple arguments, pass an array or a hash.
+
 ## Android
 
 Example: `droid/<app>/src/com/calatrava/bridge/AlertPlugin.java`
@@ -72,6 +81,11 @@ The `RegisteredPlugin` interface has only two methods to implement.
 * `void call(String method, Map<String, Object> args)`: Called when a
   kernel plugin calls a native plugin. Passes the method and the hash
   as received from the kernel code.
+  
+To invoke callbacks from Android, call the method `invokeCallback()`
+on the `PluginRegistry`. This takes the callback handle as the first
+argument, and then an argument to pass to your kernel-side
+implementation as any `Object`.
 
 ### Commands
 
@@ -115,3 +129,7 @@ early in your application start-up.
 The recommended location is in your application delegate, in the
 method `application:DidFinishLaunchingWithOptions:` between the call
 to `[KernelBridge startWith:]` and `[KernelBridge launch:]`.
+
+To invoke callbacks from iOS, send the message
+`-invokeCallback:(NSString *)callbackHandle with:(id)data`. To pass
+multiple arguments, either pass an `NSArray` or an `NSDictionary`.
