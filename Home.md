@@ -6,3 +6,4 @@ Welcome to the Calatrava wiki!
 * [[Pages]]
 * [[Shell]]
 * [[Bridge API]]
+* [[Plugins]]
