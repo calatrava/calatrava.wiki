@@ -17,7 +17,7 @@ different, however.
 ## Using the shell as your iOS UI
 
 As with native pages, shell pages on iOS *must* be named
-`<PageName>Controller`. However, these pages *must* inherit from
+`<PageName>ViewController`. However, these pages *must* inherit from
 `WebViewController`. You *must* then override `- (NSString *)pageName`
 to return the page name.
 
