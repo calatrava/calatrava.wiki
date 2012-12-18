@@ -27,7 +27,7 @@ quite small.
   reference for the named page.
 
 * `calatrava.bridge.timers.start(<timeout>, <callback>)`: Start a
-  timer to fire after the timeout, given in milliseconds. When the
+  timer to fire after the timeout, given in seconds. When the
   timeout expires, the callback is called. Returns a timer handle.
   
 * `calatrava.bridge.plugins.call(<pluginName>, <method>, <args>)`:
