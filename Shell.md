@@ -40,3 +40,10 @@ These last two overrides are required due to the way that the
 JavaScript interface into a web view must be implemented on
 Android. Future improvements to Calatrava will hopefully remove the
 need for these.
+
+## Layout for the Shell
+When developing the mobile web app, you'll be testing it by running `rake web:apache:start`, and hitting `http://localhost:8888` in the browser.  The page that this serves up is compiled from `web/app/views/index.haml`.  This is a single page application html.  As the app gets built, with `rake web:build`, this haml file gets compiled along with all of your page fragments into a large html page.
+
+This is NOT the way the shell works in ios and droid.  There, each of your page fragments gets compiled into its own full html page.  This is done by using a different layout file, `shell/layouts/single_page.haml`.  These pages are laid out slightly differently.  
+
+Recognize that they need to be different, for the reasons described above, but you may need to make changes to BOTH places in order for your shell to stay consistent when run in browsers versus devices.
