@@ -116,7 +116,7 @@ The iOS part can be implemented in any Objective-C class that conforms
 to the `RegisteredPlugin` protocol. To implement this protocol there
 is only one method required.
 
-* `- (id)call:(NSString *)method withArgs:(NSDictionary *)args`. This
+* `- (id)pluginRegistry:(PluginRegistry *)prg call:(NSString *)method withArgs:(NSDictionary *)args`. This
   message is sent to your plugin instance when the plugin is called
   from the kernel.
 
