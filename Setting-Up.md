@@ -30,3 +30,15 @@ pieces.
 These instructions assume you want to use Homebrew. If you have other ways you
 like to set up your Mac for development, please go ahead. As long as you have these
 dependencies installed, it doesn't really matter how they were installed.
+
+## Some useful android commands
+
+1. See what devices are connected (ie: does android know your emulator is up?):
+`adb devices`
+2. Don't find any devices that should be? Re-start adb server:
+`adb kill-server`
+`adb start-server`
+3. See a list of Android Virtual Devices (avd):
+`android avd`
+4. Start an emulator with a particular avd:
+`emulator -avd nexus7`
