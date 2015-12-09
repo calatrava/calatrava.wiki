@@ -17,8 +17,7 @@ need to be installed beforehand.
    prefer.
 
 * to check ruby version: $ruby --version
-* if ruby version is down-level, see which versions are available:
-** $rvm list
+* if ruby version is down-level, see which versions are available with $rvm list
 * if an appropriate version is in the list, select it with $rvm use <version> 
 * if an appropriate version is not available, get it with $rvm install 2.0.0
    
