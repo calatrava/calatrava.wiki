@@ -18,7 +18,7 @@ need to be installed beforehand.
 
 * to check ruby version: $ruby --version
 * if ruby version is down-level, see which versions are available with $rvm list
-* if an appropriate version is in the list, select it with $rvm use _version_ 
+* if an appropriate version is in the list, select it with $rvm use _version_
 * if an appropriate version is not available, get it with $rvm install 2.0.0
    
 2. [bundler](http://gembundler.com/). Install in either your `rvm`
