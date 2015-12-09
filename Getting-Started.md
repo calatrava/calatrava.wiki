@@ -13,8 +13,13 @@ need to be installed beforehand.
 
 1. [rvm](http://rvm.io). Calatrava projects are configured to use
    `rvm` by default. You could use Calatrava without it, but you will
-   then need to make sure you have Ruby 1.9.3 installed however you
+   then need to make sure you have Ruby 2.2.0 or higher installed however you
    prefer.
+   a) to check ruby version: $ruby --version
+   b) if ruby version is down-level, see which versions are available:
+        $rvm list
+   c) if an appropriate version is in the list, select it with $rvm use <version> 
+   d) if an appropriate version is not available, get it with $rvm install 2.0.0
    
 2. [bundler](http://gembundler.com/). Install in either your `rvm`
    global gemset, or wherever else makes sense for your setup.
